@@ -1,0 +1,29 @@
+#headerDiv {
+  height: 100%;
+  width: 100%;
+}
+
+#backGroundDiv {
+  background-image: url("../headerSec/images/AdobeStock_781641329_Preview.jpeg");
+  height: 100%;
+  width: 100%;
+  min-height: 100vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  opacity: 0.9;
+}
+
+#brand {
+  margin-left: 20px;
+}
+
+.contactButton {
+  background-color: darkcyan;
+  color: white;
+
+}
+
+.nav-link {
+  color: white; /* Default color */
+  text-decoration: none; /* Remove underline */
+}

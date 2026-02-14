@@ -1,0 +1,64 @@
+ul li{
+    font-family: 'Noto Sans', sans-serif;
+    font-weight: bold;
+    padding: 10px;
+    list-style: none;
+}
+
+#serviceTitle{
+    font-family: 'Noto Sans', sans-serif;
+    font-weight: bold;
+}
+
+#contactUs{
+    background-color: darkcyan;
+    color: white;
+}
+#tickDiv{
+    display: flex;
+    flex-direction: column;
+}
+
+#tickDiv span{
+    padding: 10px;
+}
+#serviceImg1{
+    height: 350px;
+    width: 350px;
+    position: absolute;
+    top: 256px;
+    right: 251px;
+}
+#serviceImg2{
+    height: 350px;
+    width: 350px;
+    position: absolute;
+    top: 19px;
+    right: 80px;
+}
+
+#serviceDiv{
+    position: relative;
+}
+
+@media screen and (max-width: 1300px) {
+    #serviceImg2{
+        height: 200px;
+        width: 200px;
+        position: absolute;
+        top: -30px;
+    }
+    #serviceImg1{
+        height: 200px;
+        width: 200px;
+        position: absolute;
+        top: 80px;
+    }
+    #tickDiv span{
+  font-size: 10px;
+    }
+    .div{
+        margin-top: 195px;
+
+    }
+}

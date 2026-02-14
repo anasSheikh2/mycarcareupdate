@@ -1,0 +1,20 @@
+#footerDiv h5,small{
+color: white;
+}
+
+#footerDiv li{
+    color: white;
+}
+
+#footerDiv2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+#footerDiv2 h5{
+    margin-left: 20px;
+
+}
+

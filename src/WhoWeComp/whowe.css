@@ -1,0 +1,62 @@
+#whoWeImg1{
+    height: 350px;
+    width: 350px;
+    position: absolute;
+    top: 150px;
+    left: 380px;
+}
+#whoWeImg2{
+    height: 350px;
+    width: 350px;
+
+}
+.weDiv{
+    position: relative;
+}
+
+#weButton{
+    background-color: darkcyan;
+    color: white;
+}
+#weTitle{
+    font-family: 'Noto Sans', sans-serif;
+    font-weight: bold;
+}
+@media screen and (max-width: 1300px) {
+    #whoWeImg2{
+        height: 250px;
+        width: 250px;
+    }
+    #whoWeImg1{
+        height: 250px;
+        width: 250px;
+        left: 275px;
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    #whoWeImg2{
+        height: 200px;
+        width: 200px;
+    }
+    #whoWeImg1{
+        height: 200px;
+        width: 200px;
+        left: 200px;
+        top: 120px;
+    }
+
+    .weDiv p{
+        font-size: 8px;
+    }
+}
+@media screen and (max-width: 600px) {
+    /* #whoWeImg1{
+   
+        left: 100px;
+        top: 120px;
+    }
+    .weDiv{
+        margin-top: 00px;
+    } */
+}

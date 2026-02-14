@@ -1,0 +1,43 @@
+#aboutImg {
+    height: 50px;
+    width: 50px;
+}
+
+#aboutDiv {
+    border-radius: 10px;
+    border: 1px solid darkcyan;
+}
+
+#aboutTitle {
+    font-family: 'Noto Sans', sans-serif;
+    font-weight: bold;
+}
+
+
+@media screen and (max-width: 1300px) {
+    #aboutDiv{
+        width: 300px;
+        height: 400px;
+    }
+    #aboutTitle{
+        font-size: 1px;
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    #aboutMainDiv{
+        flex-direction: column;
+    }
+    #aboutBigDiv{
+        display: flex;
+        justify-content: center;
+    }
+    #aboutDiv{
+        width: 250px;
+        height: 350px;
+        margin: 10px;;
+    }
+    #aboutTitle{
+        font-size: 0.5px;
+    }
+}
